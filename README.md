@@ -18,7 +18,7 @@ This project serves as a demonstration of advanced SQL schema design, focusing o
 
 ```bash
 # Example connection command
-psql -U your_user -d universe < schema_dump.sql
+psql -U your_user -d universe < universe.sql
 ```
 
 ## 📚 Schema Overview
